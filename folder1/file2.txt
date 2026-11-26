@@ -1,2 +1,2 @@
-this is my file 2 for git course
-adding more content to file 2
+This is my file 2 for git course.
+Adding more content to file 2.
